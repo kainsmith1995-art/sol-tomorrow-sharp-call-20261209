@@ -10,7 +10,7 @@ CALL = (
 def main() -> None:
     output = Path("/output/entry.txt")
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(CALL, encoding="utf-8")
+    output.write_text(CALL.strip(), encoding="utf-8")
 
 
 if __name__ == "__main__":
